@@ -1,1 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhvani Chaudhari — Environmental Compliance & Data Analyst</title>
+<meta name="description" content="Dhvani Chaudhari — Environmental Compliance Analyst | EHS Data Analytics | Manufacturing Process Improvement. MySQL, Python, Tableau, Lean Six Sigma.">
+<style>
+  :root{
+    --bg:#0b0d10;
+    --bg-elev:#14171b;
+    --bg-elev-2:#1b1f24;
+    --border:#262b31;
+    --text:#e9edf1;
+    --text-dim:#a8b0b9;
+    --text-faint:#6b7480;
+    --accent:#5ee6c2;
+    --accent-dim:#2f5f52;
+    --accent-2:#7aa2ff;
+    --max:1040px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+  header.hero{
+    padding:96px 0 64px;
+    border-bottom:1px solid var(--border);
+  }
+  .eyebrow{
+    color:var(--accent);
+    font-size:13px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:600;
+    margin:0 0 14px;
+  }
+  h1{
+    font-size:clamp(32px,5vw,48px);
+    line-height:1.1;
+    margin:0 0 14px;
+    font-weight:700;
+    letter-spacing:-0.02em;
+  }
+  .tagline{
+    font-size:18px;
+    color:var(--text-dim);
+    margin:0 0 28px;
+    max-width:640px;
+  }
+  .tagline strong{color:var(--text);font-weight:600;}
+  .meta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 22px;
+    font-size:14px;
+    color:var(--text-faint);
+    margin-bottom:32px;
+  }
+  .meta-row span{display:flex;align-items:center;gap:6px;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;}
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:11px 20px;
+    border-radius:8px;
+    font-size:14px;
+    font-weight:600;
+    border:1px solid var(--border);
+    transition:border-color .15s,background .15s;
+  }
+  .btn:hover{text-decoration:none;border-color:var(--accent);}
+  .btn-primary{background:var(--accent);color:#08110e;border-color:var(--accent);}
+  .btn-primary:hover{background:#7aefd0;}
+  .btn-ghost{color:var(--text);background:var(--bg-elev);}
 
+  section{padding:64px 0;border-bottom:1px solid var(--border);}
+  section:last-of-type{border-bottom:none;}
+  .section-head{margin-bottom:32px;}
+  .section-label{
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--text-faint);
+    font-weight:700;
+    margin:0 0 8px;
+  }
+  .section-title{font-size:26px;font-weight:700;margin:0;letter-spacing:-0.01em;}
+
+  #about p{color:var(--text-dim);font-size:16px;max-width:760px;margin:0 0 16px;}
+  #about p:last-child{margin-bottom:0;}
+  #about strong{color:var(--text);font-weight:600;}
+
+  .skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+  }
+  .skill-card{
+    background:var(--bg-elev);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:18px 20px;
+  }
+  .skill-card h3{
+    margin:0 0 10px;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:var(--accent);
+    font-weight:700;
+  }
+  .skill-card p{margin:0;color:var(--text-dim);font-size:14px;line-height:1.55;}
+
+  .projects{display:flex;flex-direction:column;gap:24px;}
+  .project-card{
+    background:var(--bg-elev);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:28px 28px 26px;
+  }
+  .project-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:10px;
+  }
+  .project-title{font-size:19px;font-weight:700;margin:0;color:var(--text);}
+  .project-links a{
+    font-size:13px;
+    font-weight:600;
+    padding:6px 12px;
+    border:1px solid var(--border);
+    border-radius:6px;
+    color:var(--text-dim);
+  }
+  .project-links a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;}
+  .project-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 10px;
+    font-size:12.5px;
+    color:var(--text-faint);
+    margin-bottom:18px;
+  }
+  .tag{
+    background:var(--bg-elev-2);
+    border:1px solid var(--border);
+    border-radius:5px;
+    padding:3px 9px;
+    white-space:nowrap;
+  }
+  .project-card ul{margin:0;padding-left:20px;color:var(--text-dim);font-size:14.5px;}
+  .project-card li{margin-bottom:9px;}
+  .project-card li:last-child{margin-bottom:0;}
+  .project-card li strong{color:var(--text);font-weight:600;}
+
+  .cert-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:14px;
+  }
+  .cert-item{
+    background:var(--bg-elev);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+  }
+  .cert-item .badge{
+    font-size:11px;
+    font-weight:700;
+    color:var(--accent-2);
+    background:rgba(122,162,255,.12);
+    border-radius:5px;
+    padding:3px 8px;
+    white-space:nowrap;
+  }
+
+  footer{padding:56px 0 80px;}
+  .contact-title{font-size:24px;font-weight:700;margin:0 0 10px;}
+  footer p.sub{color:var(--text-dim);margin:0 0 26px;max-width:520px;}
+  .contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px;}
+  .copyright{color:var(--text-faint);font-size:13px;}
+
+  @media (max-width:600px){
+    header.hero{padding:64px 0 48px;}
+    section{padding:48px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <p class="eyebrow">Dhvani Chaudhari</p>
+  <h1>Environmental Compliance Analyst<br>&amp; EHS Data Analytics</h1>
+  <p class="tagline">
+    Dual-degree analyst (M.S. Environmental Science + MBA Business Analytics) and Lean Six Sigma
+    Green Belt candidate, building <strong>MySQL → Python → Tableau</strong> pipelines that turn
+    emission factors, compliance thresholds, and process data into quantified pollution-reduction
+    and process-improvement recommendations for manufacturing operations.
+  </p>
+  <div class="meta-row">
+    <span>📍 Ohio, USA — Open to Relocation</span>
+    <span>✉️ <a href="mailto:dhvani205@gmail.com">dhvani205@gmail.com</a></span>
+  </div>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="#projects">View Projects</a>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/dhvani-chaudhari70" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn btn-ghost" href="https://github.com/Dc7o" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<section id="about" class="wrap">
+  <div class="section-head">
+    <p class="section-label">About</p>
+    <h2 class="section-title">Profile</h2>
+  </div>
+  <p>
+    I apply regulatory knowledge, process-improvement methods, and statistical analysis to
+    <strong>quantify pollution impact, close compliance gaps, and reduce environmental risk</strong>
+    in manufacturing operations. My background spans laboratory environmental testing under
+    Central Pollution Control Board (CPCB) standards, business analytics leadership, and
+    graduate-level environmental science and data analytics training.
+  </p>
+  <p>
+    I build end-to-end environmental compliance analytics — MySQL database design, emission
+    factor-based estimation, compliance gap analysis, and reduction scenario modeling — validated
+    through statistical modeling in Python (statsmodels) and IBM SPSS, and delivered as Tableau
+    dashboards for EHS and operations stakeholders.
+  </p>
+  <p>
+    Proven record of delivering measurable business impact through data-driven decision-making,
+    including a <strong>500% revenue increase</strong> and <strong>33% reduction</strong> in
+    operational cycle time — and of translating large-scale environmental and operational
+    datasets (NOAA, EIA Grid Monitor, FRED, regulatory limit data) into quantified reduction
+    targets.
+  </p>
+</section>
+
+<section id="skills" class="wrap">
+  <div class="section-head">
+    <p class="section-label">Toolkit</p>
+    <h2 class="section-title">Technical Skills</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>Domain Expertise</h3>
+      <p>Environmental Compliance Analytics, Emission Factor-Based Estimation, Pollution Reduction &amp; Compliance Gap Analysis, EHS, Regulatory Reporting (CPCB, EPA), Carbon Emissions Tracking (GHG Protocol Scope 1–3), ESG Reporting, Climate Risk Assessment</p>
+    </div>
+    <div class="skill-card">
+      <h3>Lean Six Sigma &amp; Process Improvement</h3>
+      <p>DMAIC, Project Charter, SIPOC, VOC/CTQ, Process Mapping, COPQ, MSA, Gage R&amp;R, Pareto Analysis, Fishbone / 5 Whys, FMEA/RPN, Process Capability (Cp/Cpk, Pp/Ppk), SPC &amp; Control Charts</p>
+    </div>
+    <div class="skill-card">
+      <h3>Analytics &amp; Statistics</h3>
+      <p>Multiple &amp; Hierarchical Regression, Logistic Regression, Hypothesis Testing (ANOVA), Correlation Analysis, Predictive Modelling, Z-score Anomaly Detection, Suppression Effect Analysis</p>
+    </div>
+    <div class="skill-card">
+      <h3>Databases &amp; Query Languages</h3>
+      <p>MySQL, SQL Server Management Studio, Relational Database Design, Multi-table JOINs, CTEs, Window Functions (RANK, LAG), CASE WHEN Logic</p>
+    </div>
+    <div class="skill-card">
+      <h3>Programming &amp; BI Tools</h3>
+      <p>Python (statsmodels, Pandas, NumPy, matplotlib, seaborn), SQL, IBM SPSS Statistics, Tableau Desktop / Public, Power BI, Excel (Advanced)</p>
+    </div>
+    <div class="skill-card">
+      <h3>Data Sources</h3>
+      <p>NOAA GHCND, NOAA LCD, NOAA Billion-Dollar Events, EIA Grid Monitor, FRED Economic Data, regulatory emission-limit datasets</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <div class="section-head">
+    <p class="section-label">Portfolio</p>
+    <h2 class="section-title">Featured Analytics Projects</h2>
+  </div>
+  <div class="projects">
+
+    <article class="project-card">
+      <div class="project-top">
+        <h3 class="project-title">Lean Six Sigma Environmental Process Efficiency Analyzer</h3>
+        <div class="project-links">
+          <a href="https://github.com/Dc7o" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-meta">
+        <span class="tag">Python (statsmodels)</span><span class="tag">MySQL</span><span class="tag">Tableau Public</span><span class="tag">Lean Six Sigma DMAIC</span><span class="tag">N=1,000 shift-level records · 3 production lines</span>
+      </div>
+      <ul>
+        <li>Defined the improvement problem with a project charter, SIPOC, stakeholder analysis, and VOC-to-CTQ translation; established operational definitions and baseline KPIs for energy, water, emissions, and output.</li>
+        <li>Built a measurement and analysis plan using data-quality checks, Pareto prioritization, Fishbone and 5 Whys root-cause analysis, and FMEA/RPN; evaluated variation with control-chart and process-capability methods.</li>
+        <li>Validated root-cause hypotheses with correlation, VIF, and block-entry regression, identifying water use (β=0.343) and output (β=0.307) as significant energy drivers while diagnosing a suppressor effect (all VIF &lt;5).</li>
+        <li>Translated findings into an implementation-ready Improve and Control plan; built a Tableau dashboard validating <strong>11.8% lower average energy use</strong> and <strong>21.9% lower water use</strong> while output remained stable.</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <h3 class="project-title">ESG Scope 3 Carbon Tracker</h3>
+        <div class="project-links">
+          <a href="https://github.com/Dc7o/ESG-scope-3-carbon-tracker" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-meta">
+        <span class="tag">Python (statsmodels)</span><span class="tag">MySQL</span><span class="tag">Tableau Public</span><span class="tag">GHG Protocol emission factors</span><span class="tag">N=20 suppliers · 240 activity records</span>
+      </div>
+      <ul>
+        <li>Designed a MySQL relational schema for GHG Protocol Scope 3 tracking across 20 suppliers, using analytical CTEs and window functions to compute tCO₂e per category and rank suppliers by emission intensity.</li>
+        <li>Ran Block Entry regression — Block 1 Simple Linear (R²=0.40, p=0.003) and Block 2 Multiple Linear (R²=0.74, ΔR²=0.34, p=0.002) — producing full SPSS-equivalent statistical output.</li>
+        <li>Built a 3-chart Tableau dashboard identifying transport mode and total spend as the two significant Scope 3 drivers, then modeled a mode-shift <strong>reduction scenario</strong> — shifting the top 3 emitters from air/road to rail/sea — for an estimated <strong>20–30% emission reduction</strong>.</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <div class="project-top">
+        <h3 class="project-title">Weather &amp; Multi-Industry Business Intelligence Platform</h3>
+        <div class="project-links">
+          <a href="https://github.com/dc7o/weather-multi-industry-bi-platform" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="project-meta">
+        <span class="tag">IBM SPSS</span><span class="tag">MySQL</span><span class="tag">Tableau Desktop</span><span class="tag">NOAA · EIA · FRED</span><span class="tag">N=240 · 10 US cities · 5 climate zones</span>
+      </div>
+      <ul>
+        <li>Architected a MySQL-based analytics platform with 14 tables and 15+ analytical views, using CTEs, window functions, and anomaly detection across 10 U.S. cities and 5 climate zones.</li>
+        <li>Performed hierarchical and logistic regression in IBM SPSS (N=240), uncovering key relationships between weather patterns, retail performance, insurance costs, and climate anomalies.</li>
+        <li>Developed a 7-sheet interactive Tableau dashboard delivering insights such as a <strong>52.9% increase in anomaly odds per inch of precipitation</strong> and identifying Fall as the highest-risk season for insurance losses.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section id="certifications" class="wrap">
+  <div class="section-head">
+    <p class="section-label">Credentials</p>
+    <h2 class="section-title">Certifications</h2>
+  </div>
+  <div class="cert-list">
+    <div class="cert-item">Tableau Desktop Specialist <span class="badge">In Progress</span></div>
+    <div class="cert-item">Lean Six Sigma White Belt <span class="badge">Earned</span></div>
+    <div class="cert-item">Lean Six Sigma Yellow Belt <span class="badge">Earned</span></div>
+    <div class="cert-item">Lean Six Sigma Green Belt <span class="badge">In Progress</span></div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <h2 class="contact-title">Let's connect</h2>
+  <p class="sub">Open to Environmental Compliance Analyst, EHS Data Analyst, and Continuous Improvement Analyst roles across automotive &amp; manufacturing — based in Ohio, open to relocation.</p>
+  <div class="contact-links">
+    <a class="btn btn-primary" href="mailto:dhvani205@gmail.com">Email Me</a>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/dhvani-chaudhari70" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="btn btn-ghost" href="https://github.com/Dc7o" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <p class="copyright">© 2026 Dhvani Chaudhari</p>
+</footer>
+
+</body>
+</html>
